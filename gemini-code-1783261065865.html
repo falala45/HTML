@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Satrio 🤍</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="yt-audio-container">
+        <div id="yt-player"></div>
+    </div>
+
+    <section id="page-password" class="page active">
+        <div class="bg-image" style="background-image: url('assets/bg.jpg');"></div>
+        <div class="dark-overlay"></div>
+        
+        <div class="glass-card fade-in">
+            <h1 class="title-serif">Happy Birthday, Satrio 🤍</h1>
+            <p class="subtitle">Before you open this little surprise,<br>please enter the secret PIN.</p>
+            
+            <div class="input-group">
+                <span class="hint">Hint: Today's Date</span>
+                <input type="password" id="pin-input" maxlength="4" placeholder="••••" autocomplete="off">
+                <p id="password-error" class="error-msg"></p>
+            </div>
+            
+            <button id="btn-unlock" class="btn-premium">Unlock</button>
+        </div>
+    </section>
+
+    <section id="page-loading" class="page">
+        <div class="loading-container">
+            <p id="loading-text" class="title-serif-italic">Preparing your surprise...</p>
+            <div class="loading-bar-wrapper">
+                <div class="loading-bar"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-home" class="page">
+        <div class="dark-overlay"></div>
+        <div class="home-content container">
+            <div class="counter-wrapper">
+                <h2 class="title-serif font-large">Happy <span id="age-counter">0</span>th Birthday</h2>
+                <p id="home-tagline" class="subtitle-fade">Another year older,<br>another year more loved.</p>
+            </div>
+            
+            <div id="home-menu" class="menu-grid hidden">
+                <button class="btn-menu" onclick="navigateTo('menu-memories')">Video Memories</button>
+                <button class="btn-menu" onclick="navigateTo('menu-wishes')">Birthday Wishes</button>
+                <button class="btn-menu" onclick="navigateTo('menu-message')">Message Your Girlfriend</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-memories" class="page sub-menu-page">
+        <div class="container glass-card max-width-lg fade-in">
+            <button class="btn-back" onclick="navigateTo('page-home')">← Back</button>
+            <h2 class="title-serif section-title">Our Memories Together 🤍</h2>
+            
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-wishes" class="page sub-menu-page">
+        <div class="container glass-card max-width-lg fade-in">
+            <button class="btn-back" onclick="navigateTo('page-home')">← Back</button>
+            <h2 class="title-serif section-title">Happy Birthday ❤️</h2>
+            
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+            </div>
+            
+            <button class="btn-premium position-bottom" onclick="navigateTo('page-ending')">Continue 🤍</button>
+        </div>
+    </section>
+
+    <section id="menu-message" class="page sub-menu-page">
+        <div class="container glass-card max-width-md text-center fade-in">
+            <button class="btn-back" onclick="navigateTo('page-home')">← Back</button>
+            
+            <h2 class="title-serif font-medium">Do you want to reply now?</h2>
+            <p class="subtitle-serif italic-text">Were you touched? 🤍</p>
+            
+            <a href="https://wa.me/628123456789?text=Thank%20you%20my%20love!%20I%20love%20it%20so%20much%20🤍" target="_blank" class="btn-whatsapp">
+                Send WhatsApp Message
+            </a>
+        </div>
+    </section>
+
+    <section id="page-ending" class="page">
+        <div id="hearts-container"></div>
+        <div class="ending-content container">
+            <p class="ending-text" data-delay="0">Thank you for opening my little surprise.</p>
+            <p class="ending-text font-serif-main" data-delay="1.5">Happy Birthday, Satrio 🤍</p>
+            <p class="ending-text valediction" data-delay="3.2">Love,</p>
+            <p class="ending-text valediction name-highlight" data-delay="3.8">Yolanda</p>
+            
+            <button id="btn-finish" class="btn-premium hidden" onclick="navigateTo('page-home')">Finish</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
